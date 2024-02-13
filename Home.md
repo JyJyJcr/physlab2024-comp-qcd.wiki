@@ -8,7 +8,7 @@ Physlab2024 計算物理班 格子WCD の 技術Wikiです。
 
 ## 目録
 
-[物理学科aiサーバのアクセス手順](Server-Access)
-[物理学科aiサーバの利用方法](Server-Usage)
+- [物理学科aiサーバのアクセス手順](Server-Access)
+- [物理学科aiサーバの利用方法](Server-Usage)
 
 **!TODO!**
