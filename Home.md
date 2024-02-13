@@ -1,3 +1,7 @@
-# aaa
+# Physlab2024 計算物理班 格子QCD Wiki
 
-Welcome to the physlab2024-comp-qcd wiki!
+Physlab2024 計算物理班 格子WCD の Wikiです。
+
+# リンク集
+
+**!TODO!**
