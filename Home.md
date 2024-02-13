@@ -1,6 +1,6 @@
 # Physlab2024 計算物理班 格子QCD 技術Wiki
 
-Physlab2024 計算物理班 格子WCD の 技術Wikiです。
+Physlab2024 計算物理班 格子QCD の 技術Wiki です。
 
 ## 目的
 
